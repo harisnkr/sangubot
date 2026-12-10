@@ -1,4 +1,7 @@
 # sangubot
+
+> **Status: Abandoned** — This project is no longer maintained. It is a Python script from 2019 that automates form-filling to check for University of London (UOL) results and sends Telegram notifications, and remains public as a reference only. Python dependencies were last security-patched in Dec 2026.
+
 Python script to automate form filling for UOL results while notifying the release of results. This tutorial will go over the creation of a new Telegram bot for your Telegram group, and the further configuration to link it up with the script to get notifications The idea of this script is to automate tedious process of repeatedly the filling out the details to check if the results for the academic year is out. The form will be filled out and submitted every **5 minutes**.
 
 # Getting started
